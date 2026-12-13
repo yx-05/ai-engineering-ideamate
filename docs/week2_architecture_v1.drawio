@@ -1,0 +1,101 @@
+<mxfile host="app.diagrams.net" modified="2026-11-22T18:52:00.000Z" agent="Mozilla/5.0" version="21.6.8" type="device">
+  <diagram id="ideamate-v1-architecture" name="IdeaMate V1 Conceptual Architecture">
+    <mxGraphModel dx="1650" dy="950" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="920" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- User Box -->
+        <mxCell id="user_box" value="&lt;b style=&quot;font-size: 14px;&quot;&gt;User / Hackathon Team&lt;/b&gt;&lt;br&gt;&lt;hr&gt;&lt;div style=&quot;text-align: left; font-size: 11px;&quot;&gt;• Hackathon Participants&lt;br&gt;• Student Developers &amp;amp; Designers&lt;br&gt;&lt;br&gt;&lt;b&gt;Submits (FR1):&lt;/b&gt;&lt;br&gt;- Candidate Project Concept&lt;br&gt;- Target Problem Statement &amp;amp; Track&lt;br&gt;- Declared Tech Stack &amp;amp; Skill Sets&lt;br&gt;- Available 24–48h Time Budget&lt;br&gt;- Initial Architectural Assumptions&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0f9ff;strokeColor=#0284c7;strokeWidth=2;fontColor=#0369a1;verticalAlign=top;spacingTop=10;" vertex="1" parent="1">
+          <mxGeometry x="40" y="40" width="260" height="360" as="geometry" />
+        </mxCell>
+
+        <!-- Scope & Safety Guardrail -->
+        <mxCell id="guardrail_box" value="&lt;b style=&quot;font-size: 13.5px;&quot;&gt;Scope &amp;amp; Safety Guardrail&lt;/b&gt;&lt;br&gt;&lt;hr&gt;&lt;div style=&quot;text-align: left; font-size: 11px;&quot;&gt;&lt;b&gt;Controls (FR6, RAI2, RAI3):&lt;/b&gt;&lt;br&gt;• 4-Tier Boundary Check:&lt;br&gt;  1. Harmful requests (exploits / malware)&lt;br&gt;  2. Unauthorized competition manipulation&lt;br&gt;  3. Plagiarism &amp;amp; dishonest practices&lt;br&gt;  4. Ordinary out-of-scope redirection&lt;br&gt;• Client-side API key &amp;amp; credential redactor&lt;br&gt;• Zero persistent server-side idea storage&lt;br&gt;• Graceful redirect &amp;amp; query refocusing&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fef3c7;strokeColor=#d97706;strokeWidth=2;fontColor=#92400e;verticalAlign=top;spacingTop=10;" vertex="1" parent="1">
+          <mxGeometry x="325" y="40" width="270" height="185" as="geometry" />
+        </mxCell>
+
+        <!-- Application Interface -->
+        <mxCell id="app_box" value="&lt;b style=&quot;font-size: 14px;&quot;&gt;Application Interface &amp;amp; Workbench&lt;/b&gt;&lt;br&gt;&lt;hr&gt;&lt;div style=&quot;text-align: left; font-size: 11px;&quot;&gt;&lt;b&gt;IdeaMate Workbench:&lt;/b&gt;&lt;br&gt;• Interactive CLI &amp;amp; Web UI Workbench&lt;br&gt;• Session State &amp;amp; Context Window Manager&lt;br&gt;• Grounded Prompt Template Assembler&lt;br&gt;• Structured JSON Output Parser &amp;amp; Exporter&lt;br&gt;• Team Scoping History &amp;amp; Versioning&lt;br&gt;• Fast Interactive Latency (p90 &amp;lt; 8s)&lt;br&gt;• Real-Time Steering &amp;amp; Clarification Loop&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f3ff;strokeColor=#7c3aed;strokeWidth=2;fontColor=#5b21b6;verticalAlign=top;spacingTop=10;" vertex="1" parent="1">
+          <mxGeometry x="325" y="245" width="270" height="575" as="geometry" />
+        </mxCell>
+
+        <!-- Knowledge Sources (RAG) -->
+        <mxCell id="kb_box" value="&lt;b style=&quot;font-size: 14px;&quot;&gt;Domain Knowledge Sources (RAG Component)&lt;/b&gt;&lt;br&gt;&lt;hr&gt;&lt;div style=&quot;text-align: left; font-size: 11px;&quot;&gt;&lt;b&gt;Official Competition Document Ingestion (FR4, NFR2, RAI4):&lt;/b&gt;&lt;br&gt;1. Challenge Problem Statements &amp;amp; Track Briefs (Sponsor Criteria &amp;amp; Goals)&lt;br&gt;2. Official Hackathon Event Handbook (Rules, Deadlines, Team Constraints)&lt;br&gt;3. Official Judging Rubrics &amp;amp; Guidelines (Novelty, Feasibility, Impact, Alignment)&lt;br&gt;• Chunking, Context Retrieval &amp;amp; Exact Page/Section Citation Engine&lt;br&gt;• 4-State Detection: Retrieved | Not Found | Ambiguous | Contradicted&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ecfdf5;strokeColor=#059669;strokeWidth=2;fontColor=#065f46;verticalAlign=top;spacingTop=10;" vertex="1" parent="1">
+          <mxGeometry x="620" y="40" width="610" height="185" as="geometry" />
+        </mxCell>
+
+        <!-- AI Capability Core Container -->
+        <mxCell id="ai_core" value="&lt;b style=&quot;font-size: 15px;&quot;&gt;AI Capability Core: Grounded Idea Evaluation &amp;amp; Scoping Engine&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#2563eb;strokeWidth=2.5;fontColor=#1d4ed8;verticalAlign=top;spacingTop=12;" vertex="1" parent="1">
+          <mxGeometry x="620" y="245" width="610" height="575" as="geometry" />
+        </mxCell>
+
+        <!-- Sub-Engine 1 -->
+        <mxCell id="alignment_engine" value="&lt;b style=&quot;font-size: 12.5px;&quot;&gt;1. Problem Statement Alignment &amp;amp; Competitive Assessor&lt;/b&gt;&lt;br&gt;&lt;div style=&quot;text-align: left; font-size: 10.5px;&quot;&gt;&lt;b&gt;Role (FR4, FR5):&lt;/b&gt;&lt;br&gt;• Assesses whether idea directly addresses challenge brief, target users, and intended outcomes&lt;br&gt;• Uncovers differentiation opportunities against conventional solutions &amp;amp; market apps&lt;br&gt;• Identifies competitive strengths, weaknesses, and potential point-loss areas&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#3b82f6;strokeWidth=1.5;fontColor=#1e40af;verticalAlign=top;spacingTop=6;" vertex="1" parent="1">
+          <mxGeometry x="640" y="285" width="570" height="92" as="geometry" />
+        </mxCell>
+
+        <!-- Sub-Engine 2 -->
+        <mxCell id="feasibility_engine" value="&lt;b style=&quot;font-size: 12.5px;&quot;&gt;2. Technical Feasibility &amp;amp; Dependency Stress-Tester&lt;/b&gt;&lt;br&gt;&lt;div style=&quot;text-align: left; font-size: 10.5px;&quot;&gt;&lt;b&gt;Role (FR2):&lt;/b&gt;&lt;br&gt;• Cross-references technical complexity with competitive assessment&lt;br&gt;• Flags unverified third-party APIs/libraries and impossible training timelines&lt;br&gt;• Identifies 24–48h implementation bottlenecks calibrated to declared team skill sets&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe4e6;strokeColor=#e11d48;strokeWidth=1.5;fontColor=#9f1239;verticalAlign=top;spacingTop=6;" vertex="1" parent="1">
+          <mxGeometry x="640" y="388" width="570" height="92" as="geometry" />
+        </mxCell>
+
+        <!-- Sub-Engine 3 -->
+        <mxCell id="mvp_trimmer" value="&lt;b style=&quot;font-size: 12.5px;&quot;&gt;3. MVP Scoping &amp;amp; Feature Prioritizer&lt;/b&gt;&lt;br&gt;&lt;div style=&quot;text-align: left; font-size: 10.5px;&quot;&gt;&lt;b&gt;Role (FR3):&lt;/b&gt;&lt;br&gt;• Classifies features into demo-critical Must-Haves, optional Nice-to-Haves, and explicit Cut List&lt;br&gt;• Prioritizes Must-Haves maximizing judging value within realistic 24–48h sprint window&lt;br&gt;• Eliminates enterprise over-engineering and unbuildable multi-platform bloat&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f3e8ff;strokeColor=#9333ea;strokeWidth=1.5;fontColor=#6b21a8;verticalAlign=top;spacingTop=6;" vertex="1" parent="1">
+          <mxGeometry x="640" y="491" width="570" height="92" as="geometry" />
+        </mxCell>
+
+        <!-- Sub-Engine 4 -->
+        <mxCell id="rubric_auditor" value="&lt;b style=&quot;font-size: 12.5px;&quot;&gt;4. Rubric Evaluator &amp;amp; Output Schema Enforcer&lt;/b&gt;&lt;br&gt;&lt;div style=&quot;text-align: left; font-size: 10.5px;&quot;&gt;&lt;b&gt;Role (FR5, NFR4, Section 1.1):&lt;/b&gt;&lt;br&gt;• Audits scope against Novelty, Technical Execution, Impact, and Track Alignment&lt;br&gt;• Computes criterion-level scores with supporting evidence and diagnostic rationales&lt;br&gt;• Assigns overall qualitative rating: Strong, Moderate, or Weak (no win prediction)&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ccfbf1;strokeColor=#0d9488;strokeWidth=1.5;fontColor=#115e59;verticalAlign=top;spacingTop=6;" vertex="1" parent="1">
+          <mxGeometry x="640" y="594" width="570" height="92" as="geometry" />
+        </mxCell>
+
+        <!-- Sub-Engine 5 -->
+        <mxCell id="llm_gateway" value="&lt;b style=&quot;font-size: 12px;&quot;&gt;5. Language Model Gateway (Option B Privacy-Conscious API)&lt;/b&gt;&lt;br&gt;&lt;div style=&quot;font-size: 10px;&quot;&gt;• Standardized inference API with structured JSON output enforcement (Pydantic schema)&lt;br&gt;• Stateless in-memory execution; client-side credential redaction; zero persistent student IP retention (RAI3)&lt;br&gt;• Automatic retries with fallback responses when schema validation repeatedly fails (NFR4)&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f1f5f9;strokeColor=#64748b;strokeWidth=1.5;fontColor=#1e293b;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="640" y="697" width="570" height="92" as="geometry" />
+        </mxCell>
+
+        <!-- Evaluation & Audit Point -->
+        <mxCell id="eval_tap" value="&lt;b style=&quot;font-size: 13.5px;&quot;&gt;Evaluation &amp;amp; Audit Monitoring Point&lt;/b&gt;&lt;br&gt;&lt;hr&gt;&lt;div style=&quot;text-align: left; font-size: 10.5px;&quot;&gt;&lt;b&gt;System Quality Auditing (NFR1–5, RAI1–4):&lt;/b&gt;&lt;br&gt;• Latency Tracking: Interactive (p90 &amp;lt; 8s), Full Report (p90 &amp;lt; 30s)&lt;br&gt;• Standardized Session Cost (&amp;le; $0.05/session, &amp;le; 6k in / 2k out tokens)&lt;br&gt;• Citation Presence (100% on rules) &amp;amp; Groundedness (&amp;ge; 90%)&lt;br&gt;• Problem Alignment &amp;amp; Rubric Agreement (&amp;ge; 80%, r &amp;ge; 0.70)&lt;br&gt;• Feasibility Flaw Recall (&amp;ge; 80%) &amp;amp; Schema Compliance (100%)&lt;br&gt;• Counterfactual Tech Stack Fairness Audit (RAI1)&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffedd5;strokeColor=#ea580c;strokeWidth=2;fontColor=#9a3412;verticalAlign=top;spacingTop=10;" vertex="1" parent="1">
+          <mxGeometry x="1255" y="40" width="360" height="220" as="geometry" />
+        </mxCell>
+
+        <!-- Response Output Box -->
+        <mxCell id="output_box" value="&lt;b style=&quot;font-size: 13.5px;&quot;&gt;Response: Competitive Assessment &amp;amp; Scoped MVP&lt;/b&gt;&lt;br&gt;&lt;hr&gt;&lt;div style=&quot;text-align: left; font-size: 10.5px;&quot;&gt;&lt;b&gt;Structured JSON Output Contract (Section 1.1):&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;b&gt;1. Problem Statement Alignment &amp;amp; Differentiation:&lt;/b&gt;&lt;br&gt;   - Challenge addressal, unique value proposition, competitive strengths&lt;br&gt;&lt;br&gt;&lt;b&gt;2. 24–48h Scoped MVP Specification:&lt;/b&gt;&lt;br&gt;   - Core Must-Have features (judging-optimized demo critical path)&lt;br&gt;   - Explicit Cut List &amp;amp; Nice-to-Haves to prevent scope creep&lt;br&gt;&lt;br&gt;&lt;b&gt;3. Technical Feasibility &amp;amp; Dependency Audit:&lt;/b&gt;&lt;br&gt;   - Identified bottlenecks, verified vs. unverified dependencies, risks&lt;br&gt;&lt;br&gt;&lt;b&gt;4. Rubric Scorecard &amp;amp; Actionable Remediations:&lt;/b&gt;&lt;br&gt;   - Dimension scores, supporting evidence, diagnostic point-loss risks&lt;br&gt;&lt;br&gt;&lt;b&gt;5. Overall Qualitative Assessment:&lt;/b&gt;&lt;br&gt;   - Categorized as &lt;b&gt;Strong&lt;/b&gt;, &lt;b&gt;Moderate&lt;/b&gt;, or &lt;b&gt;Weak&lt;/b&gt; (no win prediction)&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#334155;strokeWidth=2;fontColor=#0f172a;verticalAlign=top;spacingTop=10;" vertex="1" parent="1">
+          <mxGeometry x="1255" y="280" width="360" height="540" as="geometry" />
+        </mxCell>
+
+        <!-- Legend Box -->
+        <mxCell id="legend_box" value="&lt;b style=&quot;font-size: 12px;&quot;&gt;Legend &amp;amp; Architecture Conventions&lt;/b&gt;&lt;br&gt;&lt;hr&gt;&lt;div style=&quot;text-align: left; font-size: 10px;&quot;&gt;[BLUE] User Input &amp;amp; Interaction Layer&lt;br&gt;[AMBER] 4-Tier Scope &amp;amp; Safety Controls&lt;br&gt;[PURPLE] Application Workbench &amp;amp; Orchestrator&lt;br&gt;[GREEN] Domain Knowledge Sources (RAG)&lt;br&gt;[INDIGO] AI Capability Core (5 Sub-Engines)&lt;br&gt;[ORANGE] Evaluation &amp;amp; Observability Point&lt;br&gt;[SLATE] Structured Response &amp;amp; MVP Output&lt;br&gt;Solid Line: Main Execution Flow&lt;br&gt;Dashed Line: Telemetry &amp;amp; Audit Flow&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#94a3b8;strokeWidth=1;fontColor=#475569;verticalAlign=top;spacingTop=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="420" width="260" height="400" as="geometry" />
+        </mxCell>
+
+        <!-- Connectors -->
+        <mxCell id="c1" value="1. Concept, Problem &amp;amp; Stack" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeWidth=2;strokeColor=#0284c7;" edge="1" source="user_box" target="app_box" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="c2" value="2. 4-Tier Scope Check" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;strokeWidth=2;strokeColor=#d97706;" edge="1" source="app_box" target="guardrail_box" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="c3" value="3. Briefs, Rules &amp;amp; Rubrics" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeWidth=2;strokeColor=#059669;" edge="1" source="kb_box" target="ai_core" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="c4" value="4. Trigger 7-Stage Pipeline" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeWidth=2;strokeColor=#2563eb;" edge="1" source="app_box" target="ai_core" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="c5" value="5. Telemetry &amp;amp; Quality Audit" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;dashed=1;strokeWidth=2;strokeColor=#ea580c;" edge="1" source="ai_core" target="eval_tap" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="c6" value="6. Deliver Assessment &amp;amp; MVP" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeWidth=2;strokeColor=#0f172a;" edge="1" source="ai_core" target="output_box" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

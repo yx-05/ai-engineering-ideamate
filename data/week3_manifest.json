@@ -1,0 +1,17 @@
+{
+  "pipeline_version": "week3-v1",
+  "generated_at_utc": "2026-11-21T10:40:59.939718+00:00",
+  "records": [
+    {
+      "source_id": "S01",
+      "source_filename": "codenection Problem Statements.pdf",
+      "source_sha256": "d1b10b0fbb1f0aab3b89db62eff010509691fb3820d66c87dd5760954821c0e6",
+      "prepared_output": "data/processed/prepared_text.jsonl",
+      "prepared_sha256": "f9a738214bcdb1b35cf1a75f961710cf93859bd619badbb53c5ab7660de1323d",
+      "processing_note": "paragraph-aware-char-500",
+      "source_version": "CodeNection 2026 Problem Statements v1.0",
+      "access_rights": "Public Hackathon Event Materials",
+      "status": "Prepared; quality review pending"
+    }
+  ]
+}
